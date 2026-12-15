@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "AI Soul Quiz",
+      "hasCanvas": false,
+      "bodyTextLen": 288,
+      "bodyTextHash": "4399fe9bf6c84b0a9b3bf3df60c8f3864d2572b32020291bbbdba61077e370da",
+      "bodyTextPrefix": "X11 Experience 11 EN 繁中 EXPERIENCE 11 AI Soul Quiz Discover your",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/palette-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "AI Soul Quiz",
+      "hasCanvas": false,
+      "bodyTextLen": 288,
+      "bodyTextHash": "4399fe9bf6c84b0a9b3bf3df60c8f3864d2572b32020291bbbdba61077e370da",
+      "bodyTextPrefix": "X11 Experience 11 EN 繁中 EXPERIENCE 11 AI Soul Quiz Discover your",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/palette-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/palette-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

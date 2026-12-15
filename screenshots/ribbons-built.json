@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Music Soul Quiz",
+      "hasCanvas": true,
+      "bodyTextLen": 315,
+      "bodyTextHash": "545fdba741302d0a79efe73760869a9846b9e71f65036ab74dfcda62c8e92543",
+      "bodyTextPrefix": "X11 Experience 11 EN 繁中 EXPERIENCE 11 MUSIC SOUL QUIZ FIND YOUR ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/ribbons-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Music Soul Quiz",
+      "hasCanvas": true,
+      "bodyTextLen": 315,
+      "bodyTextHash": "545fdba741302d0a79efe73760869a9846b9e71f65036ab74dfcda62c8e92543",
+      "bodyTextPrefix": "X11 Experience 11 EN 繁中 EXPERIENCE 11 MUSIC SOUL QUIZ FIND YOUR ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/ribbons-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/ribbons-built.json"
+}

@@ -1,0 +1,165 @@
+@import "@fontsource/quantico/400.css";
+@import "@fontsource/quantico/700.css";
+@import "@fontsource/chiron-hei-hk/latin-400.css";
+@import "@fontsource/chiron-hei-hk/latin-700.css";
+@import "@fontsource/chiron-hei-hk/chinese-traditional-400.css";
+@import "@fontsource/chiron-hei-hk/chinese-traditional-700.css";
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Quantico", "Chiron Hei HK", sans-serif;
+  --font-sans: "Chiron Hei HK", "Quantico", sans-serif;
+
+  --color-bg: #000300;
+  --color-surface: #000300;
+  --color-surface-2: #000300;
+  --color-fg: #fffeff;
+  --color-muted: color-mix(in oklab, #fffeff 68%, #000300);
+  --color-line: color-mix(in oklab, #fffeff 32%, #000300);
+  --color-primary: #ff01fb;
+  --color-primary-ink: #000300;
+  --color-accent: #02a9ea;
+  --color-accent-ink: #000300;
+  --color-yellow: #faff00;
+  --color-yellow-ink: #000300;
+
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--color-primary);
+    color: var(--color-primary-ink);
+  }
+}
+
+.cover {
+  min-height: 70dvh;
+}
+
+.stage-grid {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--color-accent) 45%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-accent) 45%, transparent) 1px, transparent 1px);
+  background-size: 72px 72px;
+  opacity: 0.45;
+  mask-image: radial-gradient(ellipse at 50% 30%, #000 10%, transparent 72%);
+}
+
+.pick {
+  box-shadow:
+    0 0 0 1px var(--color-primary),
+    0 0 28px color-mix(in oklab, var(--color-primary) 32%, transparent);
+}
+
+.enter {
+  animation: enter 420ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.meter {
+  transition: width 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.eq {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 1rem;
+}
+
+.eq span {
+  display: block;
+  width: 3px;
+  height: 100%;
+  transform-origin: bottom;
+  background: var(--color-primary);
+  animation: eq 0.9s ease-in-out infinite;
+}
+
+.eq span:nth-child(2) {
+  animation-delay: 0.15s;
+  background: var(--color-accent);
+}
+
+.eq span:nth-child(3) {
+  animation-delay: 0.28s;
+  background: var(--color-yellow);
+}
+
+.eq span:nth-child(4) {
+  animation-delay: 0.08s;
+  background: var(--color-accent);
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes eq {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enter {
+    animation: none;
+  }
+
+  .meter {
+    transition: none;
+  }
+
+  .eq span {
+    animation: none;
+    transform: scaleY(0.7);
+  }
+}

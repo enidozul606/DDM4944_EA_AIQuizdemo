@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Music Soul Quiz",
+      "hasCanvas": true,
+      "bodyTextLen": 289,
+      "bodyTextHash": "9bc9e19bb9e18293cc0f6903438b0bf60166540c5b90140237f433140df4ea02",
+      "bodyTextPrefix": "X11 EN 繁中 X11 MUSIC SOUL QUIZ FIND YOUR SOUL. SHARE YOUR SOUND. ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/x11.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Music Soul Quiz",
+      "hasCanvas": true,
+      "bodyTextLen": 289,
+      "bodyTextHash": "9bc9e19bb9e18293cc0f6903438b0bf60166540c5b90140237f433140df4ea02",
+      "bodyTextPrefix": "X11 EN 繁中 X11 MUSIC SOUL QUIZ FIND YOUR SOUL. SHARE YOUR SOUND. ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/x11-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/x11.json"
+}
